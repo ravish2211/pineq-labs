@@ -1,0 +1,8 @@
+.DS_Store
+.env
+__pycache__/
+forensics/
+qa_reports/
+*.log
+deployment_test/
+qa_screenshots/

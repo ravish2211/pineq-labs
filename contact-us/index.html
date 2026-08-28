@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us - PineQ Lab Technology</title>
+<meta content="Get in touch with PineQ Lab. We're here to answer your queries and explore how we can deliver impact." name="description"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;family=Open+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="/assets/css/globals.css" rel="stylesheet"/>
+<link href="/assets/css/templates.css" rel="stylesheet"/>
+<style>
+    .contact-grid { max-width: 1200px; margin: 80px auto; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; padding: 0 20px; }
+    
+    .form-group { margin-bottom: 25px; }
+    .form-group label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 8px; color: var(--body-text); }
+    .form-group label span { color: red; }
+    .form-control { width: 100%; padding: 15px; border: 1px solid var(--border-light); border-radius: 8px; background: var(--light-gray); font-family: var(--font-body); font-size: 14px; }
+    .form-control:focus { outline: none; border-color: var(--primary-blue); background: var(--white); }
+    textarea.form-control { resize: vertical; min-height: 120px; }
+    
+    .faq-section { background: var(--light-gray); padding: 80px 0; }
+    .faq-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; padding: 0 20px; align-items: start; }
+    .faq-image img { width: 100%; border-radius: 20px; object-fit: cover; }
+    
+    .accordion-item { border-bottom: 1px solid var(--border-light); margin-bottom: 10px; }
+    .accordion-header { width: 100%; text-align: left; background: none; border: none; padding: 20px 0; font-family: var(--font-body); font-size: 16px; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; color: var(--body-text); }
+    .accordion-header .icon { font-size: 24px; color: var(--primary-blue); font-weight: 400; }
+    .accordion-body { padding: 0 0 20px; display: none; color: var(--muted-text); line-height: 1.6; }
+    .accordion-item.active .accordion-body { display: block; }
+    .accordion-item.active .icon { content: '-'; }
+
+    @media (max-width: 1024px) {
+      .contact-grid { grid-template-columns: 1fr; }
+      .faq-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+<link href="__PRODUCTION_DOMAIN__/contact-us/" rel="canonical"/><meta content="Contact Us - PineQ Lab Technology" property="og:title"/><meta content="Get in touch with PineQ Lab. We're here to answer your queries and explore how we can deliver impact." property="og:description"/><meta content="__PRODUCTION_DOMAIN__/contact-us/" property="og:url"/><meta content="website" property="og:type"/><link href="/assets/images/Untitled-design-r9hfjo39hmmbfstkg8ai1jmsnecsdczjj5qvp33qio.png" rel="icon"/></head>
+<body>
+<app-header></app-header>
+<main class="page-content">
+<section class="hero-transformation reveal" style="margin-top: 0; border-radius: 0; padding: 120px 20px;">
+<h1>Contact Us</h1>
+<p style="position: relative; z-index: 1;">Home &gt; Contact</p>
+</section>
+<!-- Contact Form & Map -->
+<section class="contact-grid reveal">
+<div>
+<h2 style="font-size: 14px; color: var(--secondary-purple); text-transform: uppercase; letter-spacing: 1px;">Contact</h2>
+<h1 style="font-size: 40px; margin-bottom: 20px;">Get in Touch with PineQ Lab</h1>
+<p style="color: var(--muted-text); margin-bottom: 40px;">We're here to answer your queries, understand your hiring goals, and explore how PineQ can deliver impact through strategic staffing and workforce solutions.</p>
+<iframe allowfullscreen="" height="300" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14008.11475143015!2d77.359239!3d28.628867!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDM3JzQzLjkiTiA3N8KwMjEnMzMuMyJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" style="border:0; border-radius: 12px;" width="100%"></iframe>
+</div>
+<div>
+<!-- Notice: The form UI is built for visual fidelity. Backend endpoint is blocked/unconfigured. -->
+<form action="#" id="contactForm" method="POST">
+<div class="form-group">
+<label>FULL NAME <span>*</span></label>
+<input class="form-control" placeholder="Your Full Name" required="" type="text"/>
+</div>
+<div class="form-group">
+<label>EMAIL ADDRESS <span>*</span></label>
+<input class="form-control" placeholder="Business email only" required="" type="email"/>
+</div>
+<div class="form-group">
+<label>COMMENTS / QUESTIONS <span>*</span></label>
+<textarea class="form-control" placeholder="Share your requirements or message here" required=""></textarea>
+</div>
+<button class="btn btn-primary" style="padding: 15px 40px; font-size: 16px;" type="submit">Submit</button>
+</form>
+<div id="formStatus" style="display: none; margin-top: 15px; color: var(--muted-text); font-size: 14px;">[BACKEND BLOCKED / NOT CONFIGURED] Message not sent.</div>
+</div>
+</section>
+<!-- FAQ -->
+<section class="faq-section reveal">
+<div class="faq-grid">
+<div class="faq-image">
+<img alt="FAQ" src="/assets/images/happy-businessman-using-laptop-during-a-seminar-in-convention-center-e1751540267196-1.jpg"/>
+</div>
+<div>
+<h2 style="font-size: 14px; color: var(--secondary-purple); text-transform: uppercase; letter-spacing: 1px;">FAQ</h2>
+<h1 style="font-size: 40px; margin-bottom: 40px;">Your Questions, Clearly Answered</h1>
+<div class="accordion">
+<div class="accordion-item active">
+<button class="accordion-header">What industries do you specialize in for recruitment? <span class="icon">-</span></button>
+<div class="accordion-body" style="display: block;">We serve a wide range of industries including IT &amp; SaaS, Banking &amp; Financial Services (BFSI), Healthcare, E-commerce, Manufacturing, Logistics, and Pharma. Our domain-specific recruiters ensure role-to-industry alignment.</div>
+</div>
+<div class="accordion-item">
+<button class="accordion-header">Do you offer both IT and Non-IT hiring support? <span class="icon">+</span></button>
+<div class="accordion-body">Yes, we provide end-to-end recruitment for both technical roles and functional/business operations roles.</div>
+</div>
+<div class="accordion-item">
+<button class="accordion-header">How fast can you deliver candidate profiles? <span class="icon">+</span></button>
+<div class="accordion-body">Depending on role complexity, we typically share the first batch of vetted profiles within 48 to 72 hours.</div>
+</div>
+<div class="accordion-item">
+<button class="accordion-header">What is your RPO (Recruitment Process Outsourcing) model? <span class="icon">+</span></button>
+<div class="accordion-body">Our RPO model takes full ownership of your hiring lifecycle, scaling your team efficiently while reducing time-to-fill and cost-per-hire.</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<app-footer></app-footer>
+<a class="whatsapp-widget" href="#">
+<img alt="WhatsApp" src="/assets/images/WhatsApp_Image_2025-06-12_at_16.42.44_849b23e5-removebg-preview-1-300x216.png"/>
+</a>
+<script src="/assets/js/components.js"></script>
+<script src="/assets/js/main.js"></script>
+<script>
+    document.querySelectorAll('.accordion-header').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const isActive = item.classList.contains('active');
+        
+        // Close all
+        document.querySelectorAll('.accordion-item').forEach(i => {
+          i.classList.remove('active');
+          i.querySelector('.icon').textContent = '+';
+        });
+        
+        if (!isActive) {
+          item.classList.add('active');
+          item.querySelector('.icon').textContent = '-';
+        }
+      });
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('formStatus').style.display = 'block';
+    });
+  </script>
+</body>
+</html>

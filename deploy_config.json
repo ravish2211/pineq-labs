@@ -1,0 +1,4 @@
+{
+    "__INSTRUCTIONS__": "REPLACE the production_domain value before running build_production.py. Do NOT include a trailing slash.",
+    "production_domain": "https://REPLACE_BEFORE_DEPLOYMENT.com"
+}

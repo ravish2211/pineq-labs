@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Blogs - PineQ Lab Technology</title>
+<meta content="Explore the World of Tech with PineQ Lab." name="description"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;family=Open+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="/assets/css/globals.css" rel="stylesheet"/>
+<link href="/assets/css/templates.css" rel="stylesheet"/>
+<style>
+    .blog-header { text-align: center; padding: 100px 20px 40px; }
+    .blog-header h1 { font-size: 72px; }
+    @media (max-width: 1024px) { .blog-header h1 { font-size: 54px; } }
+    @media (max-width: 768px) { .blog-header h1 { font-size: 42px; } }
+    .blog-grid { max-width: 1200px; margin: 0 auto 80px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; padding: 0 20px; }
+    .blog-card { border: 1px solid var(--border-light); border-radius: 12px; overflow: hidden; transition: transform 0.3s; background: var(--white); }
+    .blog-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+    .blog-card img { width: 100%; height: 200px; object-fit: cover; }
+    .blog-card-content { padding: 25px; }
+    .blog-card h3 { font-size: 20px; margin-bottom: 15px; min-height: 50px; }
+    .blog-card .read-more { color: var(--primary-blue); font-weight: 600; display: inline-flex; align-items: center; gap: 5px; }
+    @media (max-width: 1024px) { .blog-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 768px) { .blog-grid { grid-template-columns: 1fr; } }
+  </style>
+<link href="__PRODUCTION_DOMAIN__/blogs/" rel="canonical"/><meta content="Blogs - PineQ Lab Technology" property="og:title"/><meta content="Explore the World of Tech with PineQ Lab." property="og:description"/><meta content="__PRODUCTION_DOMAIN__/blogs/" property="og:url"/><meta content="website" property="og:type"/><link href="/assets/images/Untitled-design-r9hfjo39hmmbfstkg8ai1jmsnecsdczjj5qvp33qio.png" rel="icon"/></head>
+<body>
+<app-header></app-header>
+<main class="page-content">
+<section class="blog-header reveal">
+<div style="color: var(--secondary-purple); font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">Blog</div>
+<h1>Explore the World of Tech</h1>
+</section>
+<section class="blog-grid reveal">
+<a class="blog-card" href="/benefits-of-cloud-computing/">
+<img alt="Benefits of Cloud Computing" src="/assets/images/image-8D4CQ9N.jpg"/>
+<div class="blog-card-content">
+<h3>Benefits of Cloud Computing</h3>
+<span class="read-more">Read More →</span>
+</div>
+</a>
+<a class="blog-card" href="/evolution-of-mobile-applications/">
+<img alt="Evolution of Mobile Applications" src="/assets/images/image-DU8JAAD-1024x577.jpg"/>
+<div class="blog-card-content">
+<h3>Evolution of Mobile Applications</h3>
+<span class="read-more">Read More →</span>
+</div>
+</a>
+</section>
+</main>
+<app-footer></app-footer>
+<script src="/assets/js/components.js"></script>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>

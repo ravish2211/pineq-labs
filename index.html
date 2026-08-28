@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta content="PineQ Lab delivers high-impact RPO solutions, strategic IT &amp; non-IT hiring, and digital business transformation tailored for global enterprises and startups." name="description"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PineQ Lab Technology - Innovation Amplified</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;family=Open+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="/assets/css/globals.css" rel="stylesheet"/>
+<style>
+    /* Hero Section */
+    .hero {
+      position: relative;
+      height: 80vh;
+      min-height: 600px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--white);
+      overflow: hidden;
+    }
+    .hero-video {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      min-width: 100%;
+      min-height: 100%;
+      width: auto;
+      height: auto;
+      transform: translate(-50%, -50%);
+      z-index: -2;
+      object-fit: cover;
+    }
+    .hero-overlay {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 53, 0.6); /* Dark navy overlay */
+      z-index: -1;
+    }
+    .hero-content {
+      max-width: 900px;
+      padding: 0 20px;
+      z-index: 1;
+    }
+    .hero-content h1 {
+      color: var(--white);
+      margin-bottom: 20px;
+      font-size: 64px;
+    }
+    .hero-content p {
+      font-size: 18px;
+      margin-bottom: 40px;
+      line-height: 1.6;
+    }
+    .hero-buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+    .hero-buttons .btn {
+      padding: 15px 30px;
+      font-size: 16px;
+    }
+    .hero-buttons .btn-outline {
+      background: transparent;
+      border: 2px solid var(--primary-blue);
+      color: var(--white);
+    }
+    
+    /* Logo Ticker */
+    .logo-ticker {
+      background: var(--primary-blue);
+      padding: 40px 0;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+    .ticker-track {
+      display: inline-block;
+      animation: scroll 30s linear infinite;
+    }
+    .ticker-track img {
+      height: 40px;
+      margin: 0 40px;
+      vertical-align: middle;
+      filter: brightness(0) invert(1);
+    }
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Service Grid */
+    .services-section {
+      padding: 100px 0;
+      background: var(--light-gray);
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .service-card {
+      border-radius: 12px;
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 250px;
+      font-family: var(--font-heading);
+      font-size: 24px;
+      font-weight: 600;
+    }
+    .service-card:nth-child(1) { background-color: #7b818c; }
+    .service-card:nth-child(2) { background-color: #e8dfcf; color: var(--body-text); }
+    .service-card:nth-child(3) { background-color: #8c889f; }
+    .service-card:nth-child(4) { background-color: #6e6b72; }
+
+    @media (max-width: 1024px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .services-grid { grid-template-columns: 1fr; }
+      .hero-content h1 { font-size: 40px; }
+      .hero-buttons { flex-direction: column; }
+    }
+  </style>
+<link href="__PRODUCTION_DOMAIN__/" rel="canonical"/><meta content="PineQ Lab Technology - Innovation Amplified" property="og:title"/><meta content="PineQ Lab Technology services for PineQ Lab Technology - Innovation Amplified" property="og:description"/><meta content="__PRODUCTION_DOMAIN__/" property="og:url"/><meta content="website" property="og:type"/><link href="/assets/images/Untitled-design-r9hfjo39hmmbfstkg8ai1jmsnecsdczjj5qvp33qio.png" rel="icon"/></head>
+<body>
+<app-header></app-header>
+<!-- Hero Section -->
+<section class="hero">
+<video autoplay="" class="hero-video" loop="" muted="" playsinline="">
+<source src="/assets/videos/home.mp4" type="video/mp4"/>
+</video>
+<div class="hero-overlay"></div>
+<div class="hero-content reveal active">
+<h1>Smart Talent RPO Solutions GCC-Focused Staffing</h1>
+<p>We empower organizations and Global Capability Centers (GCCs) with high-impact recruitment, strategic RPO models, and workforce consulting – driving talent transformation across IT, BFSI, Healthcare, and more.</p>
+<div class="hero-buttons">
+<a class="btn btn-primary" href="/contact-us/">Get Consultation</a>
+<a class="btn btn-outline" href="/about-us/">Explore Services</a>
+</div>
+</div>
+</section>
+<!-- Ticker -->
+<section class="logo-ticker">
+<div class="ticker-track">
+<!-- Duplicate for infinite loop effect -->
+<img alt="Mphasis" src="/assets/images/Mphasis_logo.svg-r8gugfzq2gr1y82x28l2e41g0vyp2gtwvl2s2w4p34.png"/>
+<img alt="PNC" src="/assets/images/png-transparent-pnc-financial-services-logo-finance-association-for-corporate-growth-bank-bank-blue-company-text-r8guhyid2utmly5asaa6k0p6funkcbn85qd5pn8d8g.png"/>
+<img alt="Zachry" src="/assets/images/zachry_group_logo-r8gjadj0ooclqy3vuxx2c2mcgfphjdnalj4qyya4n4.jpeg"/>
+<img alt="Trilogy" src="/assets/images/1654190699109-r8gjaot2yos1m9ni12sl5zrvl25w3qw2n2ykq9tekg.jpeg"/>
+<img alt="Hexaware" src="/assets/images/download-r8gudvvjgp8ycfsq04rmlra9t4kq44o7ux571rxa0w.jpeg"/>
+<img alt="Mphasis" src="/assets/images/Mphasis_logo.svg-r8gugfzq2gr1y82x28l2e41g0vyp2gtwvl2s2w4p34.png"/>
+<img alt="PNC" src="/assets/images/png-transparent-pnc-financial-services-logo-finance-association-for-corporate-growth-bank-bank-blue-company-text-r8guhyid2utmly5asaa6k0p6funkcbn85qd5pn8d8g.png"/>
+<img alt="Zachry" src="/assets/images/zachry_group_logo-r8gjadj0ooclqy3vuxx2c2mcgfphjdnalj4qyya4n4.jpeg"/>
+<img alt="Trilogy" src="/assets/images/1654190699109-r8gjaot2yos1m9ni12sl5zrvl25w3qw2n2ykq9tekg.jpeg"/>
+<img alt="Hexaware" src="/assets/images/download-r8gudvvjgp8ycfsq04rmlra9t4kq44o7ux571rxa0w.jpeg"/>
+</div>
+</section>
+<!-- Service Grid -->
+<section class="services-section">
+<div class="container services-grid reveal">
+<div class="service-card">Enterprise &amp;<br/>Cyber Security</div>
+<div class="service-card">Data<br/>Engineering<br/>&amp; Analytics</div>
+<div class="service-card">Cloud Solution</div>
+<div class="service-card">ERP Services</div>
+</div>
+</section>
+<app-footer></app-footer>
+<a class="whatsapp-widget" href="#">
+<img alt="WhatsApp" src="/assets/images/WhatsApp_Image_2025-06-12_at_16.42.44_849b23e5-removebg-preview-1-300x216.png"/>
+</a>
+<script src="/assets/js/components.js"></script>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>
